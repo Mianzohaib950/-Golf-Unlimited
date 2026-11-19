@@ -7,6 +7,10 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteBase /
 
+  # Old site URLs that no longer exist: 410 Gone so Google drops them from the index.
+  # (mod_rewrite matches the decoded path, so %26 is matched as "&".)
+  RewriteRule ^(about-us|contact-us|driving-range-&-practice|faqs)/?$ - [G,NC,L]
+
   # Trailing-slash URLs 301 to the canonical slash-less form.
   RewriteCond %{REQUEST_URI} ^/(.+)/$
   RewriteRule ^ /%1 [R=301,L]
