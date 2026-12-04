@@ -334,6 +334,9 @@ h1 *, h2 *, h3 *, h4 *, h5 *, h6 * {
 .gn-post-section { margin-bottom: 48px; scroll-margin-top: 88px; }
 .gn-post-section h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); line-height: 1.2; letter-spacing: -0.015em; color: #1A1A18; margin-bottom: 18px; }
 .gn-post-section .gn-prose p, .gn-post-section .gn-prose li { font-size: 1.02rem; }
+.gn-figure { margin: 28px 0 8px; }
+.gn-figure img { width: 100%; height: auto; display: block; background: #D8D6CE; }
+.gn-figure figcaption { font-size: 0.8rem; line-height: 1.6; color: rgba(26,26,24,0.62); padding-top: 10px; }
 .gn-table-wrap { overflow-x: auto; margin: 8px 0 22px; border: 1px solid rgba(26,26,24,0.12); }
 .gn-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 520px; }
 .gn-table th, .gn-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(26,26,24,0.1); vertical-align: top; line-height: 1.6; }

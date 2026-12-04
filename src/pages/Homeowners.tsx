@@ -121,6 +121,9 @@ export default function Homeowners({ navigate }: Props) {
         <LinkCards navigate={navigate} items={[
           { page: blogPage('golf-ball-netting-cost'), title: 'How much does golf ball netting cost?', body: 'Typical prices for homes, and what makes a net cost more or less.' },
           { page: blogPage('golf-ball-damage-to-house-who-pays'), title: 'Golf ball damage: who pays?', body: 'What insurers and lawyers say about golfer, course and homeowner liability.' },
+          { page: blogPage('protect-windows-patio-from-golf-balls'), title: 'How to protect windows and patios', body: 'Panels, patio protection or a full net: which one fits your home.' },
+          { page: blogPage('how-tall-should-golf-ball-netting-be'), title: 'How tall should a golf net be?', body: 'What sets the height of a residential net, and why poles matter.' },
+          { page: blogPage('golf-netting-color-and-appearance'), title: 'Golf netting color and appearance', body: 'How to choose colors that blend in with your home and the course.' },
           { page: servicePage('golf-net-replacement-repair'), title: 'Golf net replacement & repair', body: 'Worn net on sound poles? Replace the net, not the whole structure.' },
         ]} />
       </Section>

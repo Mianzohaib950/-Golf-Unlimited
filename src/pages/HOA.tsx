@@ -84,6 +84,7 @@ export default function HOA({ navigate }: Props) {
       <Section eyebrow="Keep reading" heading="Guides and services for golf communities" tone="white">
         <LinkCards navigate={navigate} items={[
           { page: blogPage('hoa-approval-golf-netting'), title: 'How to get HOA approval for golf netting', body: 'What to read, what to submit and how to make approval quick.' },
+          { page: blogPage('golf-netting-color-and-appearance'), title: 'Golf netting color and appearance', body: 'How color, poles and mesh change how visible a net is, and what to show a committee.' },
           { page: servicePage('window-patio-golf-ball-protection'), title: 'Window & patio golf ball protection', body: 'Net panels that protect specific windows or patios without a full structure.' },
           { page: servicePage('golf-netting-installation'), title: 'Golf netting installation', body: 'How a net is planned, approved and installed, usually in 2 to 5 days.' },
         ]} />

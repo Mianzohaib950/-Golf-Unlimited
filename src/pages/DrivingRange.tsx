@@ -1,7 +1,7 @@
 import CTASection from '../components/CTASection'
 import { FaqBlock, LinkCards, Section } from '../components/ContentBlocks'
 import { drivingRangeFaqs } from '../data/faqs'
-import { servicePage } from '../seo'
+import { blogPage, servicePage } from '../seo'
 import type { Page } from '../App'
 
 interface Props { navigate: (p: Page) => void }
@@ -104,8 +104,9 @@ export default function DrivingRange({ navigate }: Props) {
 
       <FaqBlock heading="Driving range and golf course netting FAQs" items={drivingRangeFaqs} />
 
-      <Section eyebrow="Services" heading="Services for courses and ranges" tone="white">
+      <Section eyebrow="Services and guides" heading="Services and guides for courses and ranges" tone="white">
         <LinkCards navigate={navigate} items={[
+          { page: blogPage('driving-range-netting-guide'), title: 'Driving range netting guide', body: 'Specs, cost drivers and what golf course owners should know before they build.' },
           { page: servicePage('golf-net-replacement-repair'), title: 'Golf net replacement & repair', body: 'New nets for sound poles, net repairs, and pole repainting or replacement.' },
           { page: servicePage('golf-netting-only'), title: 'Custom golf netting (netting only)', body: 'Knotless polyester range netting made to size and shipped anywhere.' },
           { page: servicePage('golf-netting-installation'), title: 'Golf netting installation', body: 'Our crew installs everything from the posts to the nets.' },

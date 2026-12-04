@@ -255,6 +255,7 @@ function WindowPatioBody({ navigate }: Props) {
       <Section eyebrow="Keep reading" heading="Guides for homeowners" tone="white">
         <LinkCards navigate={navigate} items={[
           { page: blogPage('golf-ball-damage-to-house-who-pays'), title: 'Golf ball damage: who pays?', body: 'What insurers and lawyers say about golfer, course and homeowner liability.' },
+          { page: blogPage('protect-windows-patio-from-golf-balls'), title: 'How to protect windows and patios', body: 'Panels, patio protection or a full net: which one fits your home.' },
           { page: blogPage('golf-ball-netting-cost'), title: 'How much does golf ball netting cost?', body: 'What drives the price, from small panels to a full system.' },
           { page: servicePage('golf-netting-installation'), title: 'Golf netting installation', body: 'How a full system is planned, approved and installed.' },
         ]} />

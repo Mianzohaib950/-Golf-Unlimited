@@ -21,7 +21,7 @@ export default function Blog({ navigate }: Props) {
           <p className="gn-eyebrow gn-eyebrow-light">Guides</p>
           <h1 className="gn-post-title">Golf Netting Guides &amp; Blog</h1>
           <p className="gn-hero-sub" style={{ marginBottom: 0 }}>
-            Straight answers for homeowners, HOAs and golf courses: what golf ball netting costs, who pays for golf ball damage, how to get HOA approval, and when a net needs repair or replacement.
+            Straight answers for homeowners, HOAs and golf courses: what golf ball netting costs, who pays for golf ball damage, how to get HOA approval, how tall a net should be, which colors blend in, and how to protect windows, patios and driving ranges.
           </p>
         </div>
       </header>
@@ -100,14 +100,16 @@ export function BlogPost({ navigate, slug }: Props & { slug: BlogSlug }) {
             </section>
           ))}
 
-          <div className="gn-sources">
-            <h2>Sources</h2>
-            <ul>
-              {post.sources.map(source => (
-                <li key={source.url}><a href={source.url} target="_blank" rel="noopener" className="gn-link">{source.label}</a></li>
-              ))}
-            </ul>
-          </div>
+          {post.sources.length > 0 && (
+            <div className="gn-sources">
+              <h2>Sources</h2>
+              <ul>
+                {post.sources.map(source => (
+                  <li key={source.url}><a href={source.url} target="_blank" rel="noopener" className="gn-link">{source.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           <div className="gn-author">
             <div className="gn-author-mark" aria-hidden="true">GN</div>
@@ -123,7 +125,7 @@ export function BlogPost({ navigate, slug }: Props & { slug: BlogSlug }) {
 
       <FaqBlock items={post.faqs} />
 
-      <CTASection navigate={navigate} centered subtext="Want a price for your property? Estimates are free, by phone or on site." primaryLabel="Get a free estimate" primaryPage="contact" secondaryLabel="Our services" secondaryPage="services" />
+      <CTASection navigate={navigate} centered subtext={post.cta?.subtext ?? 'Want a price for your property? Estimates are free, by phone or on site.'} primaryLabel={post.cta?.primaryLabel ?? 'Get a free estimate'} primaryPage="contact" secondaryLabel="Our services" secondaryPage="services" />
 
       <Section heading="More guides" tone="white">
         <LinkCards

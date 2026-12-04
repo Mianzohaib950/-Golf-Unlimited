@@ -141,8 +141,8 @@ const staticMeta: Record<StaticPage, PageMeta> = {
   blog: {
     name: 'Blogs',
     title: 'Golf Netting Guides & Blog | Golf Nets Unlimited',
-    description: 'Practical guides on golf ball netting: what it costs, who pays for golf ball damage, getting HOA approval, and when to repair or replace a golf net.',
-    keywords: 'golf netting blog, golf net guides, golf ball netting cost, HOA golf netting, golf net repair',
+    description: 'Practical guides on golf ball netting: cost, who pays for damage, HOA approval, net height, colors, window and patio protection, and driving ranges.',
+    keywords: 'golf netting blog, golf net guides, golf ball netting cost, HOA golf netting, golf net repair, golf netting height, driving range netting',
   },
   gallery: {
     name: 'Gallery',
