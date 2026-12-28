@@ -240,7 +240,7 @@ function hoaPost(nav: Nav): BlogBody {
                 </tbody>
               </table>
             </div>
-            <p>We provide most anything an HOA requires, from documentation and drawings to samples, and we stay with you through the approval process.</p>
+            <p>We provide almost anything an HOA requires, from documentation and drawings to samples, and we stay with you through the approval process.</p>
           </>
         ),
       },
@@ -696,7 +696,7 @@ function colorPost(nav: Nav): BlogBody {
         body: (
           <>
             <p>Black is the most common color for our steel poles, but they can be custom colored with powder coating in an array of colors, or painted to match your HOA requirements or your home color. Matching the poles to your house, wall or fence is one of the simplest ways to make a net less noticeable.</p>
-            <p>Mesh size and twine also change how much of the net you see, and they affect strength, so we recommend them for how the net will be used. For example, cart path netting is often black polyester 7/8 inch netting on a black steel structure. Custom pole colors may affect the price, so ask for it in your estimate. For the full picture, see <TextLink page={blogPage('golf-ball-netting-cost')} navigate={nav}>what golf ball netting costs for a home</TextLink>.</p>
+            <p>Mesh size and twine also change how much of the net you see, and they affect strength, so we recommend them for how the net will be used. For example, cart path netting is often black polyester 7/8 inch netting on a black steel structure. Custom pole colors may affect the price, so ask us to include them in your estimate. For the full picture, see <TextLink page={blogPage('golf-ball-netting-cost')} navigate={nav}>what golf ball netting costs for a home</TextLink>.</p>
             <Fig
               src="/images/optimized/gallery-05-760.jpg"
               alt="Golf netting with beige poles beside a backyard putting green, with the course and homes visible through the net"
@@ -737,7 +737,7 @@ function colorPost(nav: Nav): BlogBody {
               <li><strong>Material specifications</strong>, such as schedule 40 galvanized steel poles and polyester or nylon netting.</li>
               <li><strong>Photos of finished projects</strong> that are similar to yours, so the committee can see how a net looks in real life.</li>
             </ul>
-            <p>We provide most anything an HOA requires, from documentation and drawings to samples. Browse our <TextLink page="gallery" navigate={nav}>project gallery</TextLink> for photos, read the <TextLink page={blogPage('hoa-approval-golf-netting')} navigate={nav}>full guide to HOA approval</TextLink>, or see our <TextLink page="hoa" navigate={nav}>HOA golf netting</TextLink> page if you are on the board.</p>
+            <p>We provide almost anything an HOA requires, from documentation and drawings to samples. Browse our <TextLink page="gallery" navigate={nav}>project gallery</TextLink> for photos, read the <TextLink page={blogPage('hoa-approval-golf-netting')} navigate={nav}>full guide to HOA approval</TextLink>, or see our <TextLink page="hoa" navigate={nav}>HOA golf netting</TextLink> page if you are on the board.</p>
           </>
         ),
       },
