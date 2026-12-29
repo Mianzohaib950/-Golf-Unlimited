@@ -21,7 +21,7 @@ export default function Blog({ navigate }: Props) {
           <p className="gn-eyebrow gn-eyebrow-light">Guides</p>
           <h1 className="gn-post-title">Golf Netting Guides &amp; Blog</h1>
           <p className="gn-hero-sub" style={{ marginBottom: 0 }}>
-            Straight answers for homeowners, HOAs and golf courses: what golf ball netting costs, who pays for golf ball damage, how to get HOA approval, how tall a net should be, which colors blend in, and how to protect windows, patios and driving ranges.
+            Straight answers for homeowners, HOAs and golf courses: what golf ball netting costs, who pays for golf ball damage, how to get HOA approval, how tall a net should be and how long it lasts, whether you need a permit, which colors blend in, and how to protect windows, patios, pools and driving ranges.
           </p>
         </div>
       </header>

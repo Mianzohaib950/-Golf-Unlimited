@@ -4,7 +4,7 @@ import { TextLink } from '../components/ContentBlocks'
 import { blogPage, servicePage } from '../seo'
 import type { BlogSlug } from './blogMeta'
 
-// Article bodies for the four launch guides. Each one follows the Novatore SEO
+// Article bodies for the blog guides. Each one follows the Novatore SEO
 // Playbook post standard: answer-first intro, question-led H2s, a link to its
 // money page in the first half, first-hand facts from Golf Nets Unlimited's
 // own published material, and every outside fact linked to its source.
@@ -27,6 +27,9 @@ const FSR = 'https://www.fsresidential.com/Corporate/News-and-Articles/articles/
 const SPORTSYS = 'https://blog.sportsystemscanada.com/blog/golf-swings-are-almost-in-season'
 const HUNKER = 'https://www.hunker.com/12334748/window-protection-ideas-for-homes-bordering-golf-courses'
 const NETS_GALLERY = 'https://netsunlimited.com/gallery/golf-and-sport/'
+const MOHAVE = 'https://mohave.gov/departments/development-services/building-division/work-exempt-from-a-building-permit'
+const COTZEN = 'https://www.cotzenlaw.com/judge-rules-that-homeowner-must-remove-netting-that-protects-home-from-golf-balls/'
+const POOL_SCREEN = 'https://bestrescreenco.com/info/2026/11/04/what-is-the-best-pool-cage-screen-for-golf-course-homes-in-florida/'
 
 /** Real project photo with a caption, used inside article sections. */
 const Fig = ({ src, alt, caption, width = 760, height = 570 }: { src: string; alt: string; caption: string; width?: number; height?: number }) => (
@@ -46,6 +49,10 @@ export function blogBody(slug: BlogSlug, nav: Nav): BlogBody {
     case 'driving-range-netting-guide': return drivingRangePost(nav)
     case 'how-tall-should-golf-ball-netting-be': return heightPost(nav)
     case 'golf-netting-color-and-appearance': return colorPost(nav)
+    case 'golf-netting-permit-hoa-city-rules': return permitPost(nav)
+    case 'how-long-does-golf-barrier-netting-last': return lifespanPost(nav)
+    case 'protect-pool-lanai-from-golf-balls': return poolPost(nav)
+    case 'golf-course-driving-range-netting-installation-cost': return courseCostPost(nav)
   }
 }
 
@@ -204,7 +211,7 @@ function hoaPost(nav: Nav): BlogBody {
         body: (
           <>
             <p>In most HOA communities, yes. A golf net is a visible exterior structure, and exterior changes usually go through architectural review. FirstService Residential, a large community management firm, explains that <Ext href={FSR}>the HOA's architectural committee or board of directors reviews modification requests</Ext>, and that an HOA can enforce penalties or require removal of unauthorized structures.</p>
-            <p>So the rule is simple: get approval in writing before anything is built. We have extensive experience working with HOAs on golf netting; see how on our <TextLink page="hoa" navigate={nav}>HOA golf netting</TextLink> page.</p>
+            <p>So the rule is simple: get approval in writing before anything is built. Your city or county may have its own requirements too; see <TextLink page={blogPage('golf-netting-permit-hoa-city-rules')} navigate={nav}>do you need a permit for golf ball netting</TextLink>. We have extensive experience working with HOAs on golf netting; see how on our <TextLink page="hoa" navigate={nav}>HOA golf netting</TextLink> page.</p>
           </>
         ),
       },
@@ -319,7 +326,7 @@ function repairPost(nav: Nav): BlogBody {
         heading: 'When should you replace the net?',
         body: (
           <>
-            <p>When the wear is everywhere rather than in one spot. Sun-faded, stiff or brittle netting, or many tears along the run, are signs the material itself is at the end of its life. Patching it only buys a little time.</p>
+            <p>When the wear is everywhere rather than in one spot. Sun-faded, stiff or brittle netting, or many tears along the run, are signs the material itself is at the end of its life. Patching it only buys a little time. Our guide on <TextLink page={blogPage('how-long-does-golf-barrier-netting-last')} navigate={nav}>how long golf barrier netting lasts</TextLink> explains what wears a net out.</p>
             <p>If the structure is still sound, you do not need new poles. We make replacement nets to fit existing structures, and our netting carries a 10-year pro-rated warranty against UV degradation. If you have a local installer, you can also <TextLink page={servicePage('golf-netting-only')} navigate={nav}>buy the replacement netting only</TextLink>. Course managers can also read our <TextLink page={blogPage('driving-range-netting-guide')} navigate={nav}>driving range netting guide</TextLink>.</p>
           </>
         ),
@@ -406,7 +413,7 @@ function windowPatioPost(nav: Nav): BlogBody {
         body: (
           <>
             <p>A pool is part of your yard, so it is protected the same way as everything else: by stopping the ball before it gets there. A net structure along the boundary that faces the course covers the pool, the patio, the windows and the people using them. Panels on a patio cover protect only the area under that cover.</p>
-            <p>Pools, seating areas and play areas are where people spend their time, so safety is a good reason to look at a full net rather than only protecting glass. During the site visit we look at where balls land and where your family spends time, then plan the net around both.</p>
+            <p>Pools, seating areas and play areas are where people spend their time, so safety is a good reason to look at a full net rather than only protecting glass. During the site visit we look at where balls land and where your family spends time, then plan the net around both. For pool cages, lanais and outdoor kitchens, read <TextLink page={blogPage('protect-pool-lanai-from-golf-balls')} navigate={nav}>how to protect a pool or lanai from golf balls</TextLink>.</p>
           </>
         ),
       },
@@ -527,7 +534,7 @@ function drivingRangePost(nav: Nav): BlogBody {
               <li><strong>Site and access.</strong> Terrain and ground conditions affect how the poles are set.</li>
               <li><strong>What you already have.</strong> Sound existing poles can be reused for a new net.</li>
             </ul>
-            <p>Everything we make is custom, so fabrication takes time. We give you the lead time along with the price, so ask about it before you plan around a date. Also check your local requirements early, because tall structures may need permits or a review, and the rules differ from one city or county to the next. Our <TextLink page={servicePage('golf-netting-installation')} navigate={nav}>installation process</TextLink> describes how a job moves from site plan to finished net.</p>
+            <p>Everything we make is custom, so fabrication takes time. We give you the lead time along with the price, so ask about it before you plan around a date. Also check your local requirements early, because tall structures may need permits or a review, and the rules differ from one city or county to the next. Our <TextLink page={servicePage('golf-netting-installation')} navigate={nav}>installation process</TextLink> describes how a job moves from site plan to finished net. For a closer look at budgeting, see <TextLink page={blogPage('golf-course-driving-range-netting-installation-cost')} navigate={nav}>golf course and driving range netting installation costs</TextLink>.</p>
           </>
         ),
       },
@@ -738,6 +745,489 @@ function colorPost(nav: Nav): BlogBody {
               <li><strong>Photos of finished projects</strong> that are similar to yours, so the committee can see how a net looks in real life.</li>
             </ul>
             <p>We provide almost anything an HOA requires, from documentation and drawings to samples. Browse our <TextLink page="gallery" navigate={nav}>project gallery</TextLink> for photos, read the <TextLink page={blogPage('hoa-approval-golf-netting')} navigate={nav}>full guide to HOA approval</TextLink>, or see our <TextLink page="hoa" navigate={nav}>HOA golf netting</TextLink> page if you are on the board.</p>
+          </>
+        ),
+      },
+    ],
+  }
+}
+
+function permitPost(nav: Nav): BlogBody {
+  return {
+    intro: <>Whether you need a golf netting permit depends on where you live. Your city or county decides if a building permit or zoning approval is required, and your HOA has its own review on top of that. There is no single rule for every backyard, so check with both before you order. This guide is for homeowners on or near a golf course. It gives general information, not legal advice.</>,
+    sections: [
+      {
+        id: 'short-answer',
+        heading: 'Do you need a permit to put up golf netting?',
+        body: (
+          <>
+            <p>Possibly. A golf net on poles is a tall exterior structure, and local offices do not all treat it the same way. One may review it under its fence rules, while another may treat it as a separate structure with its own height limit. That is why the answer you hear from a friend in another city may not apply to your lot.</p>
+            <p>Two approvals are easy to confuse. A city or county permit is about local building and zoning law. HOA approval is about your community's private rules. Getting one does not give you the other, so ask about both.</p>
+          </>
+        ),
+      },
+      {
+        id: 'where-rules-come-from',
+        heading: 'Where do the rules for backyard golf nets come from?',
+        body: (
+          <>
+            <div className="gn-table-wrap">
+              <table className="gn-table">
+                <thead><tr><th>Source of the rule</th><th>What it may control</th><th>Who to ask</th></tr></thead>
+                <tbody>
+                  <tr><td>Zoning rules</td><td>Height of fences and structures, setbacks from property lines</td><td>City or county planning department</td></tr>
+                  <tr><td>Building code</td><td>Whether a permit is needed, and whether drawings must show the poles and footings</td><td>City or county building department</td></tr>
+                  <tr><td>HOA documents</td><td>Height, colors, placement and architectural review</td><td>Your HOA board or architectural committee</td></tr>
+                  <tr><td>Easements and deed restrictions</td><td>Areas of your lot where nothing may be built</td><td>Your title documents or a local attorney</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>A permit exemption does not mean that no rules apply. In Arizona, for example, Mohave County lists <Ext href={MOHAVE}>fences and block walls not over 7 feet high</Ext> as exempt from a building permit, and states on the same page that all other rules and ordinances still apply. That list covers fences and walls, not golf nets, and your city may set a different limit. Ask your own building department how it classifies a golf net.</p>
+          </>
+        ),
+      },
+      {
+        id: 'check-before-buying',
+        heading: 'What should you check before you buy a golf net?',
+        body: (
+          <>
+            <p>Call or visit your planning or building department and ask these questions:</p>
+            <ul>
+              <li>Does a golf ball net on poles need a building permit, zoning approval or both?</li>
+              <li>Is it treated as a fence, or as another kind of structure?</li>
+              <li>What is the maximum height on the side of my lot where the net will go?</li>
+              <li>How far from the property line must the poles be?</li>
+              <li>If I need more height than the rule allows, is there a variance process?</li>
+              <li>What drawings or engineering documents should I submit?</li>
+            </ul>
+            <p>Then ask your HOA for its architectural guidelines and application form. Write down who you spoke to and when, and ask for important answers in writing.</p>
+          </>
+        ),
+      },
+      {
+        id: 'hoa-review',
+        heading: 'How does an HOA evaluate a golf netting proposal?',
+        body: (
+          <>
+            <p>An HOA usually looks at how the net will change the view from the street, the course and the homes around you. Expect questions about:</p>
+            <ul>
+              <li><strong>Materials.</strong> Our systems use schedule 40 galvanized steel poles with polyester or nylon netting and a polypropylene rope border.</li>
+              <li><strong>Color.</strong> Netting is most often black, beige, white or green, and poles can be powder coated or painted. See <TextLink page={blogPage('golf-netting-color-and-appearance')} navigate={nav}>golf netting color and appearance</TextLink>.</li>
+              <li><strong>Pole height.</strong> The net should be as tall as your lot needs and no taller. See <TextLink page={blogPage('how-tall-should-golf-ball-netting-be')} navigate={nav}>how tall a golf ball net should be</TextLink>.</li>
+              <li><strong>Placement.</strong> Where the poles stand and how long the run is.</li>
+            </ul>
+            <p>Our guide to <TextLink page={blogPage('hoa-approval-golf-netting')} navigate={nav}>getting HOA approval for golf netting</TextLink> walks through the application step by step.</p>
+          </>
+        ),
+      },
+      {
+        id: 'submission-checklist',
+        heading: 'What goes in a submission packet for your HOA or city?',
+        body: (
+          <>
+            <p>FirstService Residential, a community management firm, lists <Ext href={FSR}>architectural drawings, material specifications and color samples</Ext> as typical parts of an HOA modification request. A complete packet for a golf net can include:</p>
+            <ol>
+              <li>A site drawing that shows your property lines, the pole locations, the height and the length of the net.</li>
+              <li>An elevation drawing or marked-up photos that show how the net will look from your yard and from the course.</li>
+              <li>A sample of the netting and the pole color.</li>
+              <li>Material specifications for the poles, netting and border.</li>
+              <li>Photos of past golf ball damage, with dates.</li>
+              <li>The application form and any fee.</li>
+            </ol>
+            <p>A city or county may ask for different documents than your HOA, such as details of the pole footings. Confirm the list before you submit.</p>
+          </>
+        ),
+      },
+      {
+        id: 'what-if-you-skip-it',
+        heading: 'What can happen if you build a net without approval?',
+        body: (
+          <>
+            <p>You can be ordered to take it down. In one New Jersey case, a law firm reported that <Ext href={COTZEN}>a judge ruled a homeowner had to remove a 65-foot safety net</Ext> built beside a golf club. The net was apparently about 10 times the height allowed, and the homeowner was sued by borough officials, the club's owners and neighbors.</p>
+            <p>That is an unusually tall net in another state, but the lesson applies anywhere. Get the height and the approval settled before any pole goes into the ground. An HOA can also require an unapproved structure to be removed.</p>
+          </>
+        ),
+      },
+      {
+        id: 'neighbors',
+        heading: 'How do you avoid disputes with neighbors over a golf net?',
+        body: (
+          <ul>
+            <li><strong>Talk early.</strong> Tell the neighbors beside you what you are planning and why, before they see poles going up.</li>
+            <li><strong>Show a drawing.</strong> A picture of the height and location answers most worries better than a description.</li>
+            <li><strong>Protect their view where you can.</strong> A net placed and sized for the actual ball flight is easier to live with than the biggest possible structure.</li>
+            <li><strong>Choose colors with care.</strong> Test samples against the background your neighbors will see, not only your own.</li>
+          </ul>
+        ),
+      },
+      {
+        id: 'how-we-help',
+        heading: 'How does Golf Nets Unlimited help with approvals?',
+        body: (
+          <>
+            <p>During a site visit we look at where balls are landing and plan the net around your lot. After a 50% deposit, we provide a site plan for your approval and stay with you through the HOA process with the documentation, drawings and samples your association asks for. We schedule the installation once everything is approved.</p>
+            <p>You submit the requests as the property owner, and the city or county has the final word on permits. To see how we work with communities, visit our <TextLink page="hoa" navigate={nav}>HOA golf netting</TextLink> page. For the build itself, see <TextLink page={servicePage('golf-netting-installation')} navigate={nav}>golf netting installation</TextLink>.</p>
+          </>
+        ),
+      },
+    ],
+  }
+}
+
+function lifespanPost(nav: Nav): BlogBody {
+  return {
+    intro: <>How long does golf netting last? There is no honest single number. The life of a barrier net depends on its material, the sun and wind it faces, how often balls hit it and how well it is looked after. Netting from Golf Nets Unlimited carries a 10-year pro-rated warranty against UV degradation. This guide is for Arizona property owners who have a permanent barrier net or are planning one.</>,
+    sections: [
+      {
+        id: 'what-shortens-life',
+        heading: 'What shortens the life of golf barrier netting?',
+        body: (
+          <>
+            <p>A barrier net stays outside all year, so wear adds up from several directions at once:</p>
+            <div className="gn-table-wrap">
+              <table className="gn-table">
+                <thead><tr><th>Factor</th><th>What it does to the net</th></tr></thead>
+                <tbody>
+                  <tr><td>UV light</td><td>Slowly weakens and fades the fibers</td></tr>
+                  <tr><td>Heat</td><td>Adds stress to a net that is already in full sun</td></tr>
+                  <tr><td>Wind</td><td>Moves the net and loads the border, cable and poles</td></tr>
+                  <tr><td>Ball impact</td><td>Wears the areas that are hit again and again</td></tr>
+                  <tr><td>Tension and rubbing</td><td>Chafes the netting where it touches branches, plants or hardware</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Two nets of the same age can look very different. A net on a quiet side yard may be in good shape long after one behind a busy tee box shows wear.</p>
+          </>
+        ),
+      },
+      {
+        id: 'material',
+        heading: 'How do material and construction affect net life?',
+        body: (
+          <>
+            <p>Our golf nets are high-performance sports netting made of polyester or nylon, chosen for strong UV ratings, and they typically have a polypropylene rope border. On driving ranges we use 100% knotless polyester.</p>
+            <p>UV stabilizers are additives mixed into the fiber to slow the damage sunlight does. Stabilizers slow the damage but do not stop it, so no outdoor net lasts forever.</p>
+            <p>When you compare quotes, look past the price. Ask what the fiber is, how it is protected from UV, how the border is built and what the warranty covers. A product name alone does not tell you these things.</p>
+          </>
+        ),
+      },
+      {
+        id: 'arizona',
+        heading: 'Why is the Arizona desert hard on golf netting?',
+        body: (
+          <>
+            <p>Arizona gives outdoor netting long hours of strong sun and very hot summers. Summer storms can bring sudden high winds, dust and falling branches. A net here works in tough conditions for much of the year.</p>
+            <p>That is why the whole system matters, not only the netting. The poles, footings, cable and border all have to be suited to the height of the net and to how exposed your site is. Our structures use schedule 40 galvanized steel poles, and the post size goes up with the height of the structure.</p>
+          </>
+        ),
+      },
+      {
+        id: 'maintenance',
+        heading: 'How do you maintain a golf net so it lasts longer?',
+        body: (
+          <>
+            <p>Routine maintenance should not normally be needed on our systems as long as plants are kept well trimmed and away from the net. A few simple habits help you catch problems while they are small:</p>
+            <ol>
+              <li>Trim shrubs, vines and trees so they do not touch or push on the net.</li>
+              <li>Walk the length of the net after storms and high winds.</li>
+              <li>Look closely once a year at the netting, the border, the cable and the base of each pole.</li>
+              <li>Remove branches or debris caught in the mesh without pulling hard on the netting.</li>
+              <li>Take photos from the same spots each time, so changes are easy to see.</li>
+            </ol>
+            <p>Sport Systems, a Canadian netting company, also recommends checking <Ext href={SPORTSYS}>for damage from wind, trees and debris, that poles still stand upright, and that net borders are still properly attached to the cabling</Ext>.</p>
+            <Fig
+              src="/images/optimized/gallery-09-760.jpg"
+              alt="Tall golf barrier netting on steel poles behind a home, seen from the fairway"
+              caption="A rear boundary net in full sun. Check the netting, the border and the pole bases at least once a year."
+            />
+          </>
+        ),
+      },
+      {
+        id: 'warning-signs',
+        heading: 'What are the signs your golf net needs replacing?',
+        body: (
+          <>
+            <ul>
+              <li><strong>Fading.</strong> Color that has clearly washed out can point to sun damage.</li>
+              <li><strong>Brittle or stiff twine.</strong> Netting that feels dry or breaks easily has lost strength.</li>
+              <li><strong>Sagging.</strong> Loose netting or a drooping cable leaves gaps that a ball can find.</li>
+              <li><strong>Tears in many places.</strong> Scattered holes suggest the material as a whole is worn.</li>
+              <li><strong>Balls getting through.</strong> If balls now reach areas the net used to protect, inspect it right away.</li>
+            </ul>
+            <p>Do not climb a pole or a ladder against a net to check it. If something high up looks wrong, take a photo from the ground and ask an installer to look.</p>
+          </>
+        ),
+      },
+      {
+        id: 'repair-or-replace',
+        heading: 'Should you repair or replace a worn golf net?',
+        body: (
+          <>
+            <p>Repair local damage, such as one cut from a fallen branch. Replace the netting when fading, brittleness or tears appear across much of the run. If the poles are still sound, a new net can usually go on the existing structure, which avoids building again from the ground up.</p>
+            <p>Our guide on <TextLink page={blogPage('golf-net-repair-or-replacement')} navigate={nav}>golf net repair or replacement</TextLink> has a simple decision table, and our <TextLink page={servicePage('golf-net-replacement-repair')} navigate={nav}>golf net replacement and repair</TextLink> page explains the service. To see how a replacement compares with a new system, read <TextLink page={blogPage('golf-ball-netting-cost')} navigate={nav}>what golf ball netting costs for a home</TextLink>.</p>
+          </>
+        ),
+      },
+      {
+        id: 'warranty-questions',
+        heading: 'What warranty questions should you ask your installer?',
+        body: (
+          <>
+            <ul>
+              <li>Does the warranty cover the netting, the structure or both?</li>
+              <li>How long does each part last under the warranty, and is it pro-rated?</li>
+              <li>Is UV degradation covered?</li>
+              <li>Is wind, storm or impact damage excluded?</li>
+              <li>What maintenance do I have to do to keep the warranty?</li>
+              <li>Who does the work if something fails?</li>
+            </ul>
+            <p>Golf Nets Unlimited gives a 1-year warranty on material and workmanship for new structures, and the netting carries a 10-year pro-rated warranty against UV degradation. A warranty is a promise about defects and coverage, not a prediction of the exact day a net will wear out. More answers are on our <TextLink page="faq" navigate={nav}>golf netting FAQs</TextLink> page.</p>
+          </>
+        ),
+      },
+    ],
+  }
+}
+
+function poolPost(nav: Nav): BlogBody {
+  return {
+    intro: <>The most reliable way to protect a pool from golf balls is to stop them before they reach it, usually with a barrier net on poles along the side that faces the course. A patio or seating area under a roof may only need net infill panels. This guide is for homeowners with a pool, lanai or outdoor kitchen on or near a golf course.</>,
+    sections: [
+      {
+        id: 'why-at-risk',
+        heading: 'Why are pools, lanais and outdoor kitchens at risk?',
+        body: (
+          <>
+            <p>They usually sit at the back of the house, which on a golf course lot is the side that faces the fairway. Homes beside a tee, at a bend in the fairway or in line with a landing area tend to take the most hits. A slice curves the ball to one side and a hook curves it to the other, so a shot that starts out straight can still finish in your yard.</p>
+            <p>These are also the places where people stay for a while. Someone swimming, cooking or sitting down to eat is not watching the tee. That makes safety a stronger reason to act than the cost of a broken tile or a dented grill.</p>
+          </>
+        ),
+      },
+      {
+        id: 'screens-and-fences',
+        heading: 'Will a pool screen or privacy fence stop golf balls?',
+        body: (
+          <>
+            <p>Do not count on it. A rescreening company in Florida writes that a pool cage screen <Ext href={POOL_SCREEN}>can sometimes slow, redirect or catch a golf ball, but performance cannot be guaranteed</Ext>, and that a fast-moving ball can still stretch, tear or dislodge the screen. Ordinary insect screen is made to keep bugs out, not to take golf ball impacts.</p>
+            <p>A privacy fence or wall has a different limit. It can stop a low ball, but balls that are still in the air pass over the top. If you find balls in the pool, they have already cleared whatever is at your boundary.</p>
+          </>
+        ),
+      },
+      {
+        id: 'options',
+        heading: 'What are your options for golf ball protection around a pool?',
+        body: (
+          <>
+            <div className="gn-table-wrap">
+              <table className="gn-table">
+                <thead><tr><th>Option</th><th>Where it fits</th><th>What to keep in mind</th></tr></thead>
+                <tbody>
+                  <tr><td>Barrier net on poles</td><td>Open pools and yards that face the course</td><td>Covers the widest area and needs approval for the height</td></tr>
+                  <tr><td>Net infill panels</td><td>Covered patios, lanais and archways</td><td>Protects only the openings the panels cover</td></tr>
+                  <tr><td>Overhead netting</td><td>Small areas where balls drop in from above</td><td>Needs supports, and leaves and debris can collect on it</td></tr>
+                  <tr><td>Golf ball resistant screen</td><td>Existing pool cages and screened lanais</td><td>Ask for impact data, and have the frame checked too</td></tr>
+                  <tr><td>Retractable screen or shade</td><td>A single opening used part of the time</td><td>Protects only while it is down, so confirm it is rated for golf balls</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Netting is what we build. Our <TextLink page={servicePage('window-patio-golf-ball-protection')} navigate={nav}>window and patio golf ball protection</TextLink> covers panels, and our <TextLink page="homeowners" navigate={nav}>residential golf netting</TextLink> page covers full systems.</p>
+          </>
+        ),
+      },
+      {
+        id: 'pool-cage-and-lanai',
+        heading: 'How do you protect a pool cage or a lanai?',
+        body: (
+          <>
+            <p>With a pool cage, you are protecting both the people inside and the enclosure itself. A net placed outside the cage, on the course side, stops balls before they hit the screen or the frame. It needs to stand high and wide enough to cover the flight path, not only the door or the panel that was damaged last.</p>
+            <p>On a covered lanai, net infill panels can fit into the openings. For one home, we attached net panels to decorative archways to protect the windows and the seating area under a covered patio. Panels like these add no poles to the yard, but they leave the pool deck beyond them uncovered.</p>
+            <Fig
+              src="/images/optimized/patio-infill-760.jpg"
+              alt="Golf ball netting panels fitted into the archways of a covered patio"
+              caption="Net infill panels in the archways of a covered patio."
+              height={505}
+            />
+          </>
+        ),
+      },
+      {
+        id: 'outdoor-kitchen',
+        heading: 'How do you protect an outdoor kitchen from golf balls?',
+        body: (
+          <>
+            <p>Start with where the cook stands. A grill, a counter and a bar are used by people who often have their backs to the course. Note which direction balls arrive from, then plan the net to cross that path.</p>
+            <p>Keep netting well away from grills, fire pits and other heat sources. Synthetic netting can melt or burn. If the kitchen is under a roof, panels in the open side may be enough. If it is out in the open, a pole-mounted net farther from the cooking area is usually the better choice.</p>
+          </>
+        ),
+      },
+      {
+        id: 'coverage',
+        heading: 'How much netting coverage does a backyard pool need?',
+        body: (
+          <>
+            <p>It depends on your distance from the tee, the angle the balls arrive from, the slope of the land and what you want covered. A ball is highest in the middle of its flight and coming down farther out, so two homes on the same hole can need different heights. Our guide to <TextLink page={blogPage('how-tall-should-golf-ball-netting-be')} navigate={nav}>golf ball netting height</TextLink> explains how this works.</p>
+            <p>Keep a short record before your site visit: where each ball landed, what it hit and the time of day. A few weeks of notes shows a pattern that a single broken item cannot.</p>
+          </>
+        ),
+      },
+      {
+        id: 'view-and-hoa',
+        heading: 'How do you keep the view and meet HOA standards?',
+        body: (
+          <>
+            <p>Our nets are built to be looked through, much like a window screen. Netting is most often black, beige, white or green, and poles can be powder coated or painted to match your home or your HOA's requirements. Our guide to <TextLink page={blogPage('golf-netting-color-and-appearance')} navigate={nav}>golf netting color and appearance</TextLink> shows how to choose.</p>
+            <p>Get approval before anything is built, and ask your city or county whether a permit is needed. A net near a pool must not replace or weaken a required pool barrier, so raise that point with the building department as well. For general window and patio advice, see <TextLink page={blogPage('protect-windows-patio-from-golf-balls')} navigate={nav}>how to protect windows, patios and pools from golf balls</TextLink>.</p>
+          </>
+        ),
+      },
+      {
+        id: 'safety-and-upkeep',
+        heading: 'What safety and seasonal maintenance does a pool net need?',
+        body: (
+          <>
+            <ul>
+              <li><strong>Keep plants trimmed.</strong> Shrubs and trees should not touch or push on the net.</li>
+              <li><strong>Check after storms.</strong> Look for tears, a loose border, a sagging cable or a leaning pole.</li>
+              <li><strong>Fix small holes early.</strong> A ball that finds a gap goes straight through.</li>
+              <li><strong>Do not let children climb it.</strong> A barrier net is made to stop golf balls, not to hold people.</li>
+              <li><strong>Stay alert.</strong> No net covers every possible shot, so take care when golfers are playing nearby.</li>
+            </ul>
+          </>
+        ),
+      },
+    ],
+  }
+}
+
+function courseCostPost(nav: Nav): BlogBody {
+  return {
+    intro: <>Golf barrier netting installation cost for a course or driving range is set by the height and length of the net, the poles and footings, the ground they stand in, wind loads and what you can reuse. Because these differ on every site, a reliable price comes from a quote for your property, not from a flat rate per foot. This guide is for superintendents, facility owners and capital planners who are building a project budget.</>,
+    sections: [
+      {
+        id: 'cost-drivers',
+        heading: 'What drives golf barrier netting installation cost?',
+        body: (
+          <>
+            <div className="gn-table-wrap">
+              <table className="gn-table">
+                <thead><tr><th>Cost driver</th><th>Why it changes the price</th></tr></thead>
+                <tbody>
+                  <tr><td>Barrier height</td><td>Taller nets need larger poles, deeper support and more netting</td></tr>
+                  <tr><td>Linear footage</td><td>More length means more netting, poles, cable and labor</td></tr>
+                  <tr><td>Pole material</td><td>Steel and wood differ in supply cost, handling and upkeep</td></tr>
+                  <tr><td>Footings</td><td>Pole height and soil decide how each pole has to be set</td></tr>
+                  <tr><td>Soil and terrain</td><td>Rock, caliche, sand and slopes can slow drilling and placement</td></tr>
+                  <tr><td>Wind loads</td><td>Exposed sites may need stronger poles, footings or closer spacing</td></tr>
+                  <tr><td>Site access</td><td>Equipment may have to reach poles without damaging turf or irrigation</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Height and length work together. Adding height along a long boundary raises the cost of every pole in the run, so it pays to know where extra height is really needed. Our <TextLink page={blogPage('driving-range-netting-guide')} navigate={nav}>driving range netting guide</TextLink> explains what the sides, the end and the boundaries of a range each have to do.</p>
+          </>
+        ),
+      },
+      {
+        id: 'poles',
+        heading: 'Should you budget for steel poles or wood poles?',
+        body: (
+          <>
+            <p>We build with both, and the right choice depends on your site. Weigh the full life of the structure, not only the purchase price:</p>
+            <ul>
+              <li><strong>Steel.</strong> Our steel poles are schedule 40 galvanized steel, and the post size goes up with the height of the structure. They can be powder coated or painted.</li>
+              <li><strong>Wood.</strong> Wood poles can suit some courses and locations. Ask how the pole is treated, how it will be inspected and how it behaves in your climate.</li>
+            </ul>
+            <p>In either case, ask who designs the poles and footings, and what wind conditions the design assumes.</p>
+          </>
+        ),
+      },
+      {
+        id: 'new-or-renet',
+        heading: 'What is the difference between a new installation and re-netting existing poles?',
+        body: (
+          <>
+            <p>A new installation includes design, poles, footings, cable, netting and labor. Re-netting keeps the structure and replaces the net and related hardware, so it can cost much less when the poles are sound.</p>
+            <p>Sound is the important word. Have the poles checked for lean, corrosion, rot and movement at the base before you budget for a net only. A new net can also load an old structure differently if its height, mesh or material changes. See <TextLink page={blogPage('golf-net-repair-or-replacement')} navigate={nav}>golf net repair or replacement</TextLink> for what to check, or <TextLink page={servicePage('golf-netting-only')} navigate={nav}>order the netting only</TextLink> if your own crew will hang it.</p>
+          </>
+        ),
+      },
+      {
+        id: 'materials-and-labor',
+        heading: 'How do netting, hardware and labor add up in a bid?',
+        body: (
+          <>
+            <p>Ask for a bid that separates the main parts, so you can see what you are paying for:</p>
+            <ol>
+              <li><strong>Netting.</strong> Fiber, mesh size, border and any sewn reinforcement. Our driving range nets are 100% knotless polyester.</li>
+              <li><strong>Structure.</strong> Poles, coating and footings, including drilling and concrete where used.</li>
+              <li><strong>Hardware.</strong> Cable, anchors, fittings and attachment points.</li>
+              <li><strong>Rigging and labor.</strong> Setting poles, hanging the net and working at height.</li>
+              <li><strong>Site work.</strong> Equipment access, removal of old material and repair of turf.</li>
+            </ol>
+            <p>We come on site and install everything from the posts to the nets. For cart paths and similar areas, we often use black polyester 7/8 inch netting on a black steel structure.</p>
+            <Fig
+              src="/images/optimized/cart-path-760.jpg"
+              alt="Black golf netting on black steel frames along both sides of a golf course cart path"
+              caption="Cart path protection: black netting on a black steel structure."
+            />
+          </>
+        ),
+      },
+      {
+        id: 'engineering-and-permits',
+        heading: 'How do engineering, permits and lead time affect the budget?',
+        body: (
+          <>
+            <p>A tall barrier catches the wind, so ask early whether your project needs stamped engineering drawings, a soils report or a building permit. Requirements differ from one city or county to the next. These items cost money and take time, so they belong in the budget from the start.</p>
+            <p>Lead time matters too. Our netting is custom made, so ask for the fabrication time together with the price. Then plan the installation around tournaments, peak season and turf work, so you lose as little playing time as possible.</p>
+          </>
+        ),
+      },
+      {
+        id: 'compare-bids',
+        heading: 'How should facility managers compare contractor bids?',
+        body: (
+          <>
+            <p>A lower total can simply mean less is included. Put each bid side by side and check the same points:</p>
+            <ul>
+              <li>Net height, length, material, mesh size and border.</li>
+              <li>Pole material, size, spacing, coating and footing depth.</li>
+              <li>The wind and soil assumptions behind the design.</li>
+              <li>Who handles drawings, engineering and permits.</li>
+              <li>What happens if drilling hits rock or buried lines.</li>
+              <li>Removal and disposal of the old net or poles.</li>
+              <li>Warranty terms for the netting and for the structure.</li>
+              <li>Proof of license and insurance.</li>
+            </ul>
+            <p>Golf Nets Unlimited is a division of Nets Unlimited, Inc., a licensed, bonded and insured contractor (AZ ROC #236070). New structures carry a 1-year warranty on material and workmanship, and our netting carries a 10-year pro-rated warranty against UV degradation.</p>
+          </>
+        ),
+      },
+      {
+        id: 'request-a-quote',
+        heading: 'What should you send with a request for a quote?',
+        body: (
+          <>
+            <p>The more a contractor knows before the site visit, the closer the first budget figure will be. Gather what you can:</p>
+            <ul>
+              <li>A site plan or aerial image with the proposed net line marked.</li>
+              <li>The approximate length, and the areas you need to protect beyond the line.</li>
+              <li>Where balls are leaving the property now, with photos.</li>
+              <li>The age, material and condition of any existing poles and netting.</li>
+              <li>Any soil report, survey or drawings of buried irrigation and utility lines.</li>
+              <li>Your preferred schedule and the dates when work cannot take place.</li>
+            </ul>
+            <p>You do not need every item to start. Call us with what you have, and we can talk through budget by phone before anyone visits.</p>
+          </>
+        ),
+      },
+      {
+        id: 'protect-the-investment',
+        heading: 'How do you protect the investment after installation?',
+        body: (
+          <>
+            <p>Put inspections on the maintenance calendar from the first day. Walk the run after high winds, do a closer check before your busiest season, and keep trees and shrubs away from the net. Sport Systems, a Canadian netting company, recommends checking <Ext href={SPORTSYS}>for damage from wind, trees and debris, that poles still stand upright, and that net borders are still properly attached to the cabling</Ext>.</p>
+            <p>Keep a log with dates and photos. It helps you repair small problems early and forecast when the net will need replacing, so the expense does not arrive as a surprise. If you manage a residential lot instead of a facility, our <TextLink page={blogPage('golf-ball-netting-cost')} navigate={nav}>home golf netting cost guide</TextLink> is the better starting point. For examples of course work, visit our <TextLink page="driving-range" navigate={nav}>driving range and golf course netting</TextLink> page.</p>
           </>
         ),
       },
