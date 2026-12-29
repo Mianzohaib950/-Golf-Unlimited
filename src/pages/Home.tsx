@@ -3,9 +3,8 @@ import type { Page } from '../App'
 import CTASection from '../components/CTASection'
 import PageLink from '../components/PageLink'
 import { LinkCards, Section } from '../components/ContentBlocks'
-import { blogList } from '../data/blogMeta'
 import { serviceList } from '../data/services'
-import { blogPage, servicePage } from '../seo'
+import { servicePage } from '../seo'
 
 const CONSENT_KEY = 'golf-nets-cookie-consent'
 
@@ -236,11 +235,6 @@ export default function Home({ navigate }: Props) {
           </div>
         </div>
       </section>
-
-      {/* ── GUIDES ── */}
-      <Section eyebrow="Guides" heading="Golf netting guides">
-        <LinkCards navigate={navigate} items={blogList.map(post => ({ page: blogPage(post.slug), title: post.title, body: post.excerpt }))} />
-      </Section>
 
       <CTASection
         navigate={navigate}
